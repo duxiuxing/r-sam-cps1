@@ -171,7 +171,7 @@ Players chose to pilot any one of three different jet fighters and must battle t
 	<genre>Beat 'em up</genre>
 	</locale>
 	<locale lang="ZHCN">
-		<title>T - 吞食天地1 王朝战争</title>
+		<title>T - 吞食天地[1] 王朝战争</title>
 		<genre>动作</genre>
 	</locale>
 		<developer>Capcom</developer>
@@ -237,7 +237,7 @@ Players chose to pilot any one of three different jet fighters and must battle t
 	<locale lang="EN">
 	<title>Ghouls'n Ghosts</title>
 	<synopsis>Three years have passed since the events of "Makaimura" and Arthur the knight once again finds himself battling against the hideous creatures of Demon World. The demons have now seized the kingdom and Arthur returns home to witness the castle's lone survivor, his beloved Gunievere, murdered by the king of the demons, Lucifer. Arthur once again embarks on a one-man quest to destroy the demonic invaders and save Gunievere's mortal soul. </synopsis>
-	<genre>Platform</genre>
+	<genre>Platformer</genre>
 	</locale>
 	<locale lang="ZHCN">
 		<title>D - 大魔界村</title>
@@ -308,11 +308,11 @@ The game was ported to the Super NES and released in 1994. An emulated version o
 	<locale lang="EN">
 	<title>Magic Sword - Heroic Fantasy</title>
 	<synopsis>The land has been cast in darkness by Drokmar, who has been corrupted by the Black Orb; an artefact that promises immortality to anyone who comes under the influence of the orb's powerful sorcery. Tw</synopsis>
-	<genre>Platform</genre>
+	<genre>Beat 'em up / Platformer</genre>
 	</locale>
 	<locale lang="ZHCN">
 		<title>M - 魔法剑 英雄的幻想</title>
-		<genre>平台</genre>
+		<genre>动作 / 平台</genre>
 	</locale>
 		<developer>Capcom</developer>
 		<publisher>Capcom</publisher>
@@ -334,7 +334,7 @@ The game was ported to the Super NES and released in 1994. An emulated version o
 	<genre>Fighting</genre>
 	</locale>
 	<locale lang="ZHCN">
-		<title>L - 洛克人1 力量之战 (CPS1版)</title>
+		<title>L - 洛克人 力量之战(CPS-1版)</title>
 		<genre>格斗</genre>
 	</locale>
 		<developer>Capcom</developer>
@@ -354,7 +354,7 @@ The game was ported to the Super NES and released in 1994. An emulated version o
 	<locale lang="EN">
 	<title>Mega Twins</title>
 	<synopsis>The game features two twins who are attempting to re-take control of their land, Alurea, after a monster unexpectedly attacks, destroying everything in its path. The people of Alurea have lived in peace for a thousand years and have forgotten how to fight, yet the land's only survivors, the twin sons of the king, must take up the challenge and return their kingdom to its former glory. The two twins, aged around 15 at the time the game takes place, venture forth in search of a legendary stone known as "Dragon Blue Eyes", which is rumored to be able to put everything back to rights.</synopsis>
-	<genre>Platform</genre>
+	<genre>Platformer</genre>
 	</locale>	
 	<locale lang="ZHCN">
 		<title>S - 双麒儿</title>
@@ -410,7 +410,7 @@ The gong that determines the new ?Master of Muscle Bomber? is sounded?</synopsis
 	<genre>Fighting</genre>
 	</locale>	
 	<locale lang="ZHCN">
-		<title>S - 摔角霸王1 最终之战</title>
+		<title>S - 摔角霸王[1 Duo] 最终之战</title>
 		<genre>格斗</genre>
 	</locale>
 		<developer>Capcom</developer>
@@ -432,7 +432,7 @@ The gong that determines the new ?Master of Muscle Bomber? is sounded?</synopsis
 	<synopsis>One night, as Nemo sleeps, he is visited in a dream by the King of Slumberland, who invites Nemo to come and play with the King's daughter, the Princess. Nemo finds himself unable to find the Princess however, so he and 'Flip', a strange companion who also turns up in the dream, decide to explore Slumberland and find the king.
 
 Nemo is a colourful and abstract platform shoot-em-up set in the dream world of Slumberland, a surreal world in which childrens' toys are running amok and must be destroyed. Nemo is armed with a magical staff that emits a burst of magic to destroy the many enemies, some of which require multiple hits. A number of power-ups also appear at regular intervals to aid Nemo in his quest through seven tough stages.</synopsis>
-	<genre>Platform</genre>
+	<genre>Platformer</genre>
 	</locale>	
 	<locale lang="ZHCN">
 		<title>M - 梦幻冒险</title>
@@ -552,7 +552,7 @@ Another notable difference is in the game's use of backdrops: instead of the wor
 	<genre>Quiz / Japanese</genre>
 	</locale>
 	<locale lang="ZHCN">
-		<title>W - 问答信长之野望2 全国版</title>
+		<title>W - 问答 信长之野望2</title>
 		<genre>问答 / 日语</genre>
 	</locale>
 		<developer>Capcom</developer>
@@ -575,7 +575,7 @@ Another notable difference is in the game's use of backdrops: instead of the wor
 	<genre>Fighting</genre>
 	</locale>
 	<locale lang="ZHCN">
-		<title>S - 摔角霸王1</title>
+		<title>S - 摔角霸王[1]</title>
 		<genre>格斗</genre>
 	</locale>	
 		<developer>Capcom</developer>
@@ -676,7 +676,7 @@ Annihilate your competition and claim the right to test your skills against the 
 	<genre>Fighting</genre>
 	</locale>	
 	<locale lang="ZHCN">
-		<title>S - 少年街霸1</title>
+		<title>S - 少年街霸(CPS-1版)</title>
 		<genre>格斗</genre>
 	</locale>
 		<developer>Capcom</developer>
@@ -698,7 +698,7 @@ Annihilate your competition and claim the right to test your skills against the 
 	<synopsis>Strider is a multi-directional scrolling platform beat-em-up in which the player takes control of 'Strider Hiryu', a ninja-style warrior who must defeat a legendary being known as 'Grandmaster Meio'. 
 
 Set in a dystopian future in the year 2048, Meio has been watching Earth from his own distant galaxy and has created a space station (known as 'The Third Moon') between Earth and its moon in order to rule over the Human race. </synopsis>
-	<genre>Platform</genre>
+	<genre>Platformer</genre>
 	</locale>
 	<locale lang="ZHCN">
 		<title>C - 出击飞龙</title>
@@ -724,7 +724,7 @@ Set in a dystopian future in the year 2048, Meio has been watching Earth from hi
 	<genre>Beat 'em up</genre>
 	</locale>
 	<locale lang="ZHCN">
-		<title>T - 吞食天地2 赤壁之战</title>
+		<title>T - 吞食天地[2] 赤壁之战</title>
 		<genre>动作</genre>
 	</locale>
 		<developer>Capcom</developer>
@@ -817,7 +817,7 @@ Lou's Companion Siva, has a character based on him as a tribute, featuring on Ca
 	<synopsis>Willow is a sideways scrolling platform shoot-em-up game loosely based upon the movie of the same name. Players take on the role of one of two characters: Willow Ufgood or Madmartigan. The hero's mission is to rescue the baby Elora Danan from the evil Queen Bavmorda and bring her back safely. If the quest fails, the Queen will plunge the world into darkness and chaos.
 
 The game consists of 6 levels, each representing a scene from the movie. Defeated enemies drop gold coins that can be collected by the player. In addition, each level is littered with locked treasure chests that can be shot open and the treasure within collected. The gold can be used to purchase a number of weapons and character power-ups from a nearby shop (represented on screen by a wise old man). All power-ups will stay with the player until all lives are lost and the game is over.</synopsis>
-	<genre>Platform</genre>
+	<genre>Platformer</genre>
 	</locale>
 	<locale lang="ZHCN">
 		<title>W - 威洛之旅</title>
